@@ -4,7 +4,7 @@ A third-person action RPG scene that runs in your browser. At dusk, in cold fog,
 
 **Play: https://ihsan-jo.github.io/the-long-hush/**
 
-- The first visit downloads about 110 MB.
+- The first visit downloads about 70 MB.
 - Play on a computer with a graphics card, using a mouse and keyboard or a controller. It does not work with touch.
 - If it runs slowly, press Esc and lower the render scale.
 
