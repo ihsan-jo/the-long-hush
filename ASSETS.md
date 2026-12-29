@@ -27,4 +27,4 @@ Lantern_01, boulder_01, dead_tree_trunk_02, dry_branches_medium_01, fern_02, fir
 
 ## Made for this game
 
-Houses, gate, bells, bell tower, walls, fences, cart, well, signpost, lamp posts, sword, scabbard, hand bell, head wrap, bare trees and tree trunks (Blender scripts in `tools/`). All shaders, fog, cloth, particles, combat and interface. Every sound and the music, which are synthesised while you play.
+Houses, gate, bells, bell tower, walls, fences, cart, well, signpost, lamp posts, sword, scabbard, hand bell, head wrap, bare trees and tree trunks, standing stones, bridge, plank causeway, charcoal burner's hut and clamp, bell frame, name posts, priory gate (Blender scripts in `tools/`). All shaders, fog, cloth, particles, combat and interface. Every sound and the music, which are synthesised while you play.
