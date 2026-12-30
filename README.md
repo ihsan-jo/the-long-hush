@@ -5,8 +5,8 @@ A third-person action RPG that runs in your browser. At dusk, in cold fog, you w
 **Play: https://ihsan-jo.github.io/the-long-hush/**
 
 - The first visit downloads about 70 MB. Later areas download when you first walk into them.
-- Play on a computer with a graphics card, using a mouse and keyboard or a controller. It does not work with touch.
-- If it runs slowly, press Esc and lower the render scale.
+- Play on a computer with a mouse and keyboard or a controller, or on a recent phone with touch controls. On a phone, tap once to play sideways; "Add to Home screen" makes it open full screen like an app.
+- The game lowers its resolution by itself when it runs slowly. You can also open the menu and set Graphics to Low.
 
 | | Mouse and keyboard | Controller |
 |---|---|---|
@@ -16,8 +16,9 @@ A third-person action RPG that runs in your browser. At dusk, in cold fog, you w
 | Roll | Space | B |
 | Lock on | Q | R3 |
 | Run | Shift | A |
-| Ring a waybell (heals and saves) | E | X |
+| Ring a waybell (heals and saves), read signs | E | X |
+| Drink from the flask | R | Y |
 
 To reach the wilderness, go through the village and take the track on the left just before the bell tower. Your journey is saved in your own browser.
 
-This is an early version with two areas, not a full game yet. Asset credits and licences are in `ASSETS.md` and `LICENSES.txt`.
+This is an early version with three areas and one boss, not a full game yet. Asset credits and licences are in `ASSETS.md` and `LICENSES.txt`.

@@ -14,7 +14,7 @@ Free "Standard" versions from quaternius.itch.io. Each pack's licence file says 
 
 ## Textures: Poly Haven, CC0
 
-bark_brown_02, brown_mud_03, forest_leaves_02, leaves_forest_ground, medieval_wood, mossy_cobblestone, mossy_rock, rough_linen, rough_wood, rustic_stone_wall, rustic_stone_wall_02, rusty_metal_02, thatch_roof_angled, weathered_planks, worn_mossy_plasterwall
+bark_brown_02, brown_mud_03, forest_leaves_02, large_sandstone_blocks_01, leaves_forest_ground, medieval_wood, mossy_cobblestone, mossy_rock, rough_linen, rough_wood, rustic_stone_wall, rustic_stone_wall_02, rusty_metal_02, thatch_roof_angled, weathered_planks, worn_mossy_plasterwall
 
 ## Scanned props: Poly Haven, CC0
 
@@ -27,4 +27,4 @@ Lantern_01, boulder_01, dead_tree_trunk_02, dry_branches_medium_01, fern_02, fir
 
 ## Made for this game
 
-Houses, gate, bells, bell tower, walls, fences, cart, well, signpost, lamp posts, sword, scabbard, hand bell, head wrap, bare trees and tree trunks, standing stones, bridge, plank causeway, charcoal burner's hut and clamp, bell frame, name posts, priory gate (Blender scripts in `tools/`). All shaders, fog, cloth, particles, combat and interface. Every sound and the music, which are synthesised while you play.
+Houses, gate, bells, bell tower, walls, fences, cart, well, signpost, lamp posts, sword, scabbard, hand bell, head wrap, bare trees and tree trunks, standing stones, bridge, plank causeway, charcoal burner's hut and clamp, bell frame, name posts, the whole of Orrel Priory and its foundry, and the boss, Bourdon (Blender scripts in `tools/`). All shaders, fog, cloth, particles, combat and interface. Every sound and the music, which are synthesised while you play.
